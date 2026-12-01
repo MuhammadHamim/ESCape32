@@ -12,7 +12,7 @@
 //
 // Included from common.h (CH32V203 branch), AFTER the WCH SDK headers.
 // This first version covers io.c.  main.c / telem.c / util.c will need more
-// lines (TIM1_*, USART1_*, FLASH_*, RCC_*);
+// lines (TIM1_*, USART1_*, FLASH_*, RCC_*); add them when you port those files.
 // =============================================================================
 #pragma once
 
@@ -212,16 +212,63 @@
 #define TIM_CR2_CCUS 0x0004              // COM event may also be caused by a trigger from another timer
 #define TIM_CR2_MMS_COMPARE_PULSE 0x0030 // TRGO = OC1 pulse
 
-// ---- core: sleep and software interrupt (replaces the ARM SCB registers) ----
+// ===========================================================================
+// ADDED FOR main.c : core-level things (the CPU core, not a peripheral)
+// ===========================================================================
+// The ARM "System Control Block" (SCB) does not exist on RISC-V. WCH puts the same jobs into the
+// interrupt controller, called PFIC (the SDK still names the pointer "NVIC" for compatibility).
+
+// SCR = System Control Register: "SLEEPONEXIT" = after an interrupt handler ends, go back to sleep
+// instead of returning to the main loop. WCH name: SCTLR (System ConTroL Register), bit 1.
 #define SCB_SCR (NVIC->SCTLR)
 #define SCB_SCR_SLEEPONEXIT 0x00000002
+
+// ICSR = "PENDSVSET" asks the CPU to run the low-priority "PendSV" handler as soon as possible.
+// RISC-V has no PendSV; ESCape32 uses the "Software interrupt" (Software_IRQn) instead.
+// IPSR = Interrupt Pending Set Register: writing a 1 to bit n marks interrupt n as pending.
+// (This is exactly what WCH's NVIC_SetPendingIRQ(Software_IRQn) does.)
 #define SCB_ICSR (NVIC->IPSR[(uint32_t)Software_IRQn >> 5])
 #define SCB_ICSR_PENDSVSET (1u << ((uint32_t)Software_IRQn & 0x1f))
 
-// ---- reset flags ("why did the chip restart?") ----
+// ---- Reset status flags ("why did the chip restart?") -----------------------------------------
+// WCH name of the STM32 "CSR": RSTSCKR = ReSeT Status and ClocK Register (same bit layout as STM32F1)
 #define RCC_CSR (RCC->RSTSCKR)
-#define RCC_CSR_RMVF 0x01000000
-#define RCC_CSR_IWDGRSTF 0x20000000
-#define RCC_CSR_WWDGRSTF 0x40000000
+#define RCC_CSR_RMVF 0x01000000     // ReMoVe Flags: write 1 to clear all the reset flags below (bit 24)
+#define RCC_CSR_IWDGRSTF 0x20000000 // the Independent WatchDoG caused the reset (bit 29)
+#define RCC_CSR_WWDGRSTF 0x40000000 // the Window WatchDoG caused the reset (bit 30)
+
+// ===========================================================================
+// ADDED FOR telem.c : USART1 (telemetry serial port) and DMA addressed by base address
+// ===========================================================================
+// The CH32V203 USART is the older "F1 style": ONE status register (STATR) and ONE data register
+// (DATAR) for both sending and receiving. libopencm3 calls them SR and DR (same as AT32F4 chips).
+#define USART1_SR (USART1->STATR)  // STATus Register: flags (TXE, TC, RXNE, IDLE, ORE ...)
+#define USART1_DR (USART1->DATAR)  // DATA Register: write = send a byte, read = received byte
+#define USART1_BRR (USART1->BRR)   // Baud Rate Register: BRR = peripheral clock / baud rate
+#define USART1_CR1 (USART1->CTLR1) // ConTroL Register 1: enable, TX/RX enable, interrupt enables
+#define USART1_CR2 (USART1->CTLR2) // ConTroL Register 2: stop bits ... (not needed by telem.c here)
+#define USART1_CR3 (USART1->CTLR3) // ConTroL Register 3: half-duplex, DMA enables
+
+// Bit names. The SDK already has them (the compiler told us: "did you mean USART_CTLR1_UE"), so we
+// just point the old name at the SDK name. No number to get wrong.
+#define USART_CR1_UE USART_CTLR1_UE         // USART Enable
+#define USART_CR1_TE USART_CTLR1_TE         // Transmitter Enable
+#define USART_CR1_RE USART_CTLR1_RE         // Receiver Enable
+#define USART_CR1_IDLEIE USART_CTLR1_IDLEIE // IDLE-line Interrupt Enable (end of a received packet)
+#define USART_CR1_TCIE USART_CTLR1_TCIE     // Transmission Complete Interrupt Enable
+#define USART_CR3_HDSEL USART_CTLR3_HDSEL   // Half-Duplex SELection: TX and RX share one wire
+#define USART_CR3_DMAT USART_CTLR3_DMAT     // DMA enable for Transmitter
+#define USART_CR3_DMAR USART_CTLR3_DMAR     // DMA enable for Receiver
+#define USART_SR_TC 0x0040                  // Transmission Complete flag (bit 6 of STATR, F1 layout: verify in the RM)
+
+// ---- DMA with a base address -------------------------------------------------------------------
+// telem.c writes DMA_CCR(USART1_DMA_BASE, 4): "DMA controller at this base address, channel 4".
+// Same idea as DMA1_CCR(n) above, but the controller address is a parameter.
+#define DMA_CHANNEL(base, n) ((DMA_Channel_TypeDef *)((base) + 0x08 + ((n) - 1) * 0x14))
+#define DMA_CCR(base, n) (DMA_CHANNEL(base, n)->CFGR)    // channel configuration
+#define DMA_CNDTR(base, n) (DMA_CHANNEL(base, n)->CNTR)  // number of items to transfer
+#define DMA_CPAR(base, n) (DMA_CHANNEL(base, n)->PADDR)  // peripheral address
+#define DMA_CMAR(base, n) (DMA_CHANNEL(base, n)->MADDR)  // memory address
+#define DMA_IFCR(base) (((DMA_TypeDef *)(base))->INTFCR) // interrupt flag clear register
 
 #endif // CH32V203
