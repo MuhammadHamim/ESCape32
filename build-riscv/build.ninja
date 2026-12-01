@@ -116,6 +116,38 @@ build CMakeFiles/CH32-rev17.3.elf.dir/mcu/CH32V203/WCH/User/system_ch32v20x.c.ob
   OBJECT_DIR = CMakeFiles/CH32-rev17.3.elf.dir
   OBJECT_FILE_DIR = CMakeFiles/CH32-rev17.3.elf.dir/mcu/CH32V203/WCH/User
 
+build CMakeFiles/CH32-rev17.3.elf.dir/mcu/CH32V203/WCH/Startup/startup_ch32v20x_D6.S.obj: ASM_COMPILER__CH32-rev17.2e3.2eelf_unscanned_ /home/hamim/work/ESCape32/mcu/CH32V203/WCH/Startup/startup_ch32v20x_D6.S || cmake_object_order_depends_target_CH32-rev17.3.elf
+  DEFINES = -DCH32 -DCH32V203 -DTARGET_NAME=\"CH32\"
+  DEP_FILE = CMakeFiles/CH32-rev17.3.elf.dir/mcu/CH32V203/WCH/Startup/startup_ch32v20x_D6.S.obj.d
+  FLAGS = -march=rv32imac_zicsr_zifencei -mabi=ilp32 -ffreestanding -ffunction-sections -fdata-sections -fsingle-precision-constant -Wall -Wextra -Wpedantic -Wundef -Wshadow -Wredundant-decls -Wstrict-prototypes -Wmissing-prototypes -Wno-variadic-macros -Wno-unused-result -Wno-unused-parameter -march=rv32imac_zicsr_zifencei -mabi=ilp32
+  INCLUDES = -I/home/hamim/work/ESCape32/src -I/home/hamim/work/ESCape32/mcu/CH32V203 -isystem /home/hamim/work/ESCape32/mcu/CH32V203/WCH/Core -isystem /home/hamim/work/ESCape32/mcu/CH32V203/WCH/Peripheral/inc -isystem /home/hamim/work/ESCape32/mcu/CH32V203/WCH/User
+  OBJECT_DIR = CMakeFiles/CH32-rev17.3.elf.dir
+  OBJECT_FILE_DIR = CMakeFiles/CH32-rev17.3.elf.dir/mcu/CH32V203/WCH/Startup
+
+build CMakeFiles/CH32-rev17.3.elf.dir/mcu/CH32V203/WCH/Peripheral/src/ch32v20x_adc.c.obj: C_COMPILER__CH32-rev17.2e3.2eelf_unscanned_ /home/hamim/work/ESCape32/mcu/CH32V203/WCH/Peripheral/src/ch32v20x_adc.c || cmake_object_order_depends_target_CH32-rev17.3.elf
+  DEFINES = -DCH32 -DCH32V203 -DTARGET_NAME=\"CH32\"
+  DEP_FILE = CMakeFiles/CH32-rev17.3.elf.dir/mcu/CH32V203/WCH/Peripheral/src/ch32v20x_adc.c.obj.d
+  FLAGS = -Os -g -ffreestanding -ffunction-sections -fdata-sections -fsingle-precision-constant -Wall -Wextra -Wpedantic -Wundef -Wshadow -Wredundant-decls -Wstrict-prototypes -Wmissing-prototypes -Wno-variadic-macros -Wno-unused-result -Wno-unused-parameter -march=rv32imac_zicsr_zifencei -mabi=ilp32
+  INCLUDES = -I/home/hamim/work/ESCape32/src -I/home/hamim/work/ESCape32/mcu/CH32V203 -isystem /home/hamim/work/ESCape32/mcu/CH32V203/WCH/Core -isystem /home/hamim/work/ESCape32/mcu/CH32V203/WCH/Peripheral/inc -isystem /home/hamim/work/ESCape32/mcu/CH32V203/WCH/User
+  OBJECT_DIR = CMakeFiles/CH32-rev17.3.elf.dir
+  OBJECT_FILE_DIR = CMakeFiles/CH32-rev17.3.elf.dir/mcu/CH32V203/WCH/Peripheral/src
+
+build CMakeFiles/CH32-rev17.3.elf.dir/mcu/CH32V203/WCH/Peripheral/src/ch32v20x_opa.c.obj: C_COMPILER__CH32-rev17.2e3.2eelf_unscanned_ /home/hamim/work/ESCape32/mcu/CH32V203/WCH/Peripheral/src/ch32v20x_opa.c || cmake_object_order_depends_target_CH32-rev17.3.elf
+  DEFINES = -DCH32 -DCH32V203 -DTARGET_NAME=\"CH32\"
+  DEP_FILE = CMakeFiles/CH32-rev17.3.elf.dir/mcu/CH32V203/WCH/Peripheral/src/ch32v20x_opa.c.obj.d
+  FLAGS = -Os -g -ffreestanding -ffunction-sections -fdata-sections -fsingle-precision-constant -Wall -Wextra -Wpedantic -Wundef -Wshadow -Wredundant-decls -Wstrict-prototypes -Wmissing-prototypes -Wno-variadic-macros -Wno-unused-result -Wno-unused-parameter -march=rv32imac_zicsr_zifencei -mabi=ilp32
+  INCLUDES = -I/home/hamim/work/ESCape32/src -I/home/hamim/work/ESCape32/mcu/CH32V203 -isystem /home/hamim/work/ESCape32/mcu/CH32V203/WCH/Core -isystem /home/hamim/work/ESCape32/mcu/CH32V203/WCH/Peripheral/inc -isystem /home/hamim/work/ESCape32/mcu/CH32V203/WCH/User
+  OBJECT_DIR = CMakeFiles/CH32-rev17.3.elf.dir
+  OBJECT_FILE_DIR = CMakeFiles/CH32-rev17.3.elf.dir/mcu/CH32V203/WCH/Peripheral/src
+
+build CMakeFiles/CH32-rev17.3.elf.dir/mcu/CH32V203/WCH/Peripheral/src/ch32v20x_flash.c.obj: C_COMPILER__CH32-rev17.2e3.2eelf_unscanned_ /home/hamim/work/ESCape32/mcu/CH32V203/WCH/Peripheral/src/ch32v20x_flash.c || cmake_object_order_depends_target_CH32-rev17.3.elf
+  DEFINES = -DCH32 -DCH32V203 -DTARGET_NAME=\"CH32\"
+  DEP_FILE = CMakeFiles/CH32-rev17.3.elf.dir/mcu/CH32V203/WCH/Peripheral/src/ch32v20x_flash.c.obj.d
+  FLAGS = -Os -g -ffreestanding -ffunction-sections -fdata-sections -fsingle-precision-constant -Wall -Wextra -Wpedantic -Wundef -Wshadow -Wredundant-decls -Wstrict-prototypes -Wmissing-prototypes -Wno-variadic-macros -Wno-unused-result -Wno-unused-parameter -march=rv32imac_zicsr_zifencei -mabi=ilp32
+  INCLUDES = -I/home/hamim/work/ESCape32/src -I/home/hamim/work/ESCape32/mcu/CH32V203 -isystem /home/hamim/work/ESCape32/mcu/CH32V203/WCH/Core -isystem /home/hamim/work/ESCape32/mcu/CH32V203/WCH/Peripheral/inc -isystem /home/hamim/work/ESCape32/mcu/CH32V203/WCH/User
+  OBJECT_DIR = CMakeFiles/CH32-rev17.3.elf.dir
+  OBJECT_FILE_DIR = CMakeFiles/CH32-rev17.3.elf.dir/mcu/CH32V203/WCH/Peripheral/src
+
 
 # =============================================================================
 # Link build statements for EXECUTABLE target CH32-rev17.3.elf
@@ -124,7 +156,7 @@ build CMakeFiles/CH32-rev17.3.elf.dir/mcu/CH32V203/WCH/User/system_ch32v20x.c.ob
 #############################################
 # Link the executable CH32-rev17.3.elf
 
-build CH32-rev17.3.elf: C_EXECUTABLE_LINKER__CH32-rev17.2e3.2eelf_ CMakeFiles/CH32-rev17.3.elf.dir/mcu/CH32V203/config.c.obj CMakeFiles/CH32-rev17.3.elf.dir/mcu/CH32V203/preset.c.obj CMakeFiles/CH32-rev17.3.elf.dir/src/io.c.obj CMakeFiles/CH32-rev17.3.elf.dir/src/main.c.obj CMakeFiles/CH32-rev17.3.elf.dir/src/prog.c.obj CMakeFiles/CH32-rev17.3.elf.dir/src/telem.c.obj CMakeFiles/CH32-rev17.3.elf.dir/src/util.c.obj CMakeFiles/CH32-rev17.3.elf.dir/mcu/CH32V203/WCH/Core/core_riscv.c.obj CMakeFiles/CH32-rev17.3.elf.dir/mcu/CH32V203/WCH/User/system_ch32v20x.c.obj
+build CH32-rev17.3.elf: C_EXECUTABLE_LINKER__CH32-rev17.2e3.2eelf_ CMakeFiles/CH32-rev17.3.elf.dir/mcu/CH32V203/config.c.obj CMakeFiles/CH32-rev17.3.elf.dir/mcu/CH32V203/preset.c.obj CMakeFiles/CH32-rev17.3.elf.dir/src/io.c.obj CMakeFiles/CH32-rev17.3.elf.dir/src/main.c.obj CMakeFiles/CH32-rev17.3.elf.dir/src/prog.c.obj CMakeFiles/CH32-rev17.3.elf.dir/src/telem.c.obj CMakeFiles/CH32-rev17.3.elf.dir/src/util.c.obj CMakeFiles/CH32-rev17.3.elf.dir/mcu/CH32V203/WCH/Core/core_riscv.c.obj CMakeFiles/CH32-rev17.3.elf.dir/mcu/CH32V203/WCH/User/system_ch32v20x.c.obj CMakeFiles/CH32-rev17.3.elf.dir/mcu/CH32V203/WCH/Startup/startup_ch32v20x_D6.S.obj CMakeFiles/CH32-rev17.3.elf.dir/mcu/CH32V203/WCH/Peripheral/src/ch32v20x_adc.c.obj CMakeFiles/CH32-rev17.3.elf.dir/mcu/CH32V203/WCH/Peripheral/src/ch32v20x_opa.c.obj CMakeFiles/CH32-rev17.3.elf.dir/mcu/CH32V203/WCH/Peripheral/src/ch32v20x_flash.c.obj
   FLAGS = -Os -g
   LINK_FLAGS = -nostartfiles -Wl,--gc-sections -Wl,--defsym,FLASH_SIZE=64K -T/home/hamim/work/ESCape32/mcu/CH32V203/config.ld -T/home/hamim/work/ESCape32/mcu/CH32V203/common.ld -march=rv32imac_zicsr_zifencei -mabi=ilp32
   LINK_LIBRARIES = -lc_nano  -lgcc  -lnosys
@@ -211,14 +243,14 @@ build all: phony CH32-rev17.3.elf CH32
 #############################################
 # Re-run CMake if any of its inputs changed.
 
-build build.ninja: RERUN_CMAKE | /home/hamim/work/ESCape32/CMakeLists.txt /home/hamim/work/ESCape32/cmake/ch32v2.cmake /home/hamim/work/ESCape32/mcu/CH32V203/config.cmake /usr/share/cmake-3.28/Modules/CMakeCInformation.cmake /usr/share/cmake-3.28/Modules/CMakeCommonLanguageInclude.cmake /usr/share/cmake-3.28/Modules/CMakeGenericSystem.cmake /usr/share/cmake-3.28/Modules/CMakeInitializeConfigs.cmake /usr/share/cmake-3.28/Modules/CMakeLanguageInformation.cmake /usr/share/cmake-3.28/Modules/CMakeSystemSpecificInformation.cmake /usr/share/cmake-3.28/Modules/CMakeSystemSpecificInitialize.cmake /usr/share/cmake-3.28/Modules/Compiler/CMakeCommonCompilerMacros.cmake /usr/share/cmake-3.28/Modules/Compiler/GNU-C.cmake /usr/share/cmake-3.28/Modules/Compiler/GNU.cmake /usr/share/cmake-3.28/Modules/Platform/Generic.cmake CMakeCache.txt CMakeFiles/3.28.3/CMakeCCompiler.cmake CMakeFiles/3.28.3/CMakeSystem.cmake
+build build.ninja: RERUN_CMAKE | /home/hamim/work/ESCape32/CMakeLists.txt /home/hamim/work/ESCape32/cmake/ch32v2.cmake /home/hamim/work/ESCape32/mcu/CH32V203/config.cmake /usr/share/cmake-3.28/Modules/CMakeASMInformation.cmake /usr/share/cmake-3.28/Modules/CMakeCInformation.cmake /usr/share/cmake-3.28/Modules/CMakeCommonLanguageInclude.cmake /usr/share/cmake-3.28/Modules/CMakeGenericSystem.cmake /usr/share/cmake-3.28/Modules/CMakeInitializeConfigs.cmake /usr/share/cmake-3.28/Modules/CMakeLanguageInformation.cmake /usr/share/cmake-3.28/Modules/CMakeSystemSpecificInformation.cmake /usr/share/cmake-3.28/Modules/CMakeSystemSpecificInitialize.cmake /usr/share/cmake-3.28/Modules/Compiler/CMakeCommonCompilerMacros.cmake /usr/share/cmake-3.28/Modules/Compiler/GNU-ASM.cmake /usr/share/cmake-3.28/Modules/Compiler/GNU-C.cmake /usr/share/cmake-3.28/Modules/Compiler/GNU.cmake /usr/share/cmake-3.28/Modules/Platform/Generic.cmake CMakeCache.txt CMakeFiles/3.28.3/CMakeASMCompiler.cmake CMakeFiles/3.28.3/CMakeCCompiler.cmake CMakeFiles/3.28.3/CMakeSystem.cmake
   pool = console
 
 
 #############################################
 # A missing CMake input file is not an error.
 
-build /home/hamim/work/ESCape32/CMakeLists.txt /home/hamim/work/ESCape32/cmake/ch32v2.cmake /home/hamim/work/ESCape32/mcu/CH32V203/config.cmake /usr/share/cmake-3.28/Modules/CMakeCInformation.cmake /usr/share/cmake-3.28/Modules/CMakeCommonLanguageInclude.cmake /usr/share/cmake-3.28/Modules/CMakeGenericSystem.cmake /usr/share/cmake-3.28/Modules/CMakeInitializeConfigs.cmake /usr/share/cmake-3.28/Modules/CMakeLanguageInformation.cmake /usr/share/cmake-3.28/Modules/CMakeSystemSpecificInformation.cmake /usr/share/cmake-3.28/Modules/CMakeSystemSpecificInitialize.cmake /usr/share/cmake-3.28/Modules/Compiler/CMakeCommonCompilerMacros.cmake /usr/share/cmake-3.28/Modules/Compiler/GNU-C.cmake /usr/share/cmake-3.28/Modules/Compiler/GNU.cmake /usr/share/cmake-3.28/Modules/Platform/Generic.cmake CMakeCache.txt CMakeFiles/3.28.3/CMakeCCompiler.cmake CMakeFiles/3.28.3/CMakeSystem.cmake: phony
+build /home/hamim/work/ESCape32/CMakeLists.txt /home/hamim/work/ESCape32/cmake/ch32v2.cmake /home/hamim/work/ESCape32/mcu/CH32V203/config.cmake /usr/share/cmake-3.28/Modules/CMakeASMInformation.cmake /usr/share/cmake-3.28/Modules/CMakeCInformation.cmake /usr/share/cmake-3.28/Modules/CMakeCommonLanguageInclude.cmake /usr/share/cmake-3.28/Modules/CMakeGenericSystem.cmake /usr/share/cmake-3.28/Modules/CMakeInitializeConfigs.cmake /usr/share/cmake-3.28/Modules/CMakeLanguageInformation.cmake /usr/share/cmake-3.28/Modules/CMakeSystemSpecificInformation.cmake /usr/share/cmake-3.28/Modules/CMakeSystemSpecificInitialize.cmake /usr/share/cmake-3.28/Modules/Compiler/CMakeCommonCompilerMacros.cmake /usr/share/cmake-3.28/Modules/Compiler/GNU-ASM.cmake /usr/share/cmake-3.28/Modules/Compiler/GNU-C.cmake /usr/share/cmake-3.28/Modules/Compiler/GNU.cmake /usr/share/cmake-3.28/Modules/Platform/Generic.cmake CMakeCache.txt CMakeFiles/3.28.3/CMakeASMCompiler.cmake CMakeFiles/3.28.3/CMakeCCompiler.cmake CMakeFiles/3.28.3/CMakeSystem.cmake: phony
 
 
 #############################################

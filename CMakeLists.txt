@@ -9,7 +9,9 @@ set(CMAKE_C_COMPILER_WORKS 1)
 set(CMAKE_C_FLAGS "-Os -g")
 set(CMAKE_C_FLAGS_DEBUG "-Og")
 project(ESCape32 C)
-
+if(CMAKE_SYSTEM_PROCESSOR STREQUAL "riscv")   # the startup file is assembly (.S)
+	enable_language(ASM)
+endif()
 
 if(UNIX AND NOT CMAKE_INSTALL_PREFIX_INITIALIZED_TO_DEFAULT) # Use 'CMAKE_INSTALL_PREFIX' as alternative system root
 	set(CMAKE_PREFIX_PATH ${CMAKE_INSTALL_PREFIX})
@@ -51,6 +53,9 @@ function(add_target name mcu)
 			mcu/CH32V203/WCH/Core/core_riscv.c
 			mcu/CH32V203/WCH/User/system_ch32v20x.c
 			mcu/CH32V203/WCH/Startup/startup_ch32v20x_D6.S
+			mcu/CH32V203/WCH/Peripheral/src/ch32v20x_adc.c      
+			mcu/CH32V203/WCH/Peripheral/src/ch32v20x_opa.c      
+			mcu/CH32V203/WCH/Peripheral/src/ch32v20x_flash.c
 		)
 	endif()
 	add_executable(${elf} ${srcs})

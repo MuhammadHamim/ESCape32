@@ -36,118 +36,6 @@ include CMakeFiles/rules.ninja
 
 cmake_ninja_workdir = /home/hamim/work/ESCape32/build/
 # =============================================================================
-# Object build statements for EXECUTABLE target CH32-rev17.3.elf
-
-
-#############################################
-# Order-only phony target for CH32-rev17.3.elf
-
-build cmake_object_order_depends_target_CH32-rev17.3.elf: phony || CMakeFiles/CH32-rev17.3.elf.dir
-
-build CMakeFiles/CH32-rev17.3.elf.dir/mcu/CH32V203/config.c.obj: C_COMPILER__CH32-rev17.2e3.2eelf_unscanned_ /home/hamim/work/ESCape32/mcu/CH32V203/config.c || cmake_object_order_depends_target_CH32-rev17.3.elf
-  DEFINES = -DCH32 -DCH32V203 -DCOMP_MAP=123 -DDEAD_TIME=35 -DSENS_MAP=0xA6 -DTARGET_NAME=\"CH32\" -DVOLT_MUL=110
-  DEP_FILE = CMakeFiles/CH32-rev17.3.elf.dir/mcu/CH32V203/config.c.obj.d
-  FLAGS = -Os -g -ffreestanding -ffunction-sections -fdata-sections -fsingle-precision-constant -Wall -Wextra -Wpedantic -Wundef -Wshadow -Wredundant-decls -Wstrict-prototypes -Wmissing-prototypes -Wno-variadic-macros -Wno-unused-result -Wno-unused-parameter -march=rv32imac_zicsr -mabi=ilp32
-  INCLUDES = -I/home/hamim/work/libopencm3/include -I/home/hamim/work/ESCape32/src -I/home/hamim/work/ESCape32/mcu/CH32V203 -I/home/hamim/work/ESCape32/mcu/CH32V203/WCH/Core -I/home/hamim/work/ESCape32/mcu/CH32V203/WCH/Peripheral/inc -I/home/hamim/work/ESCape32/mcu/CH32V203/WCH/User
-  OBJECT_DIR = CMakeFiles/CH32-rev17.3.elf.dir
-  OBJECT_FILE_DIR = CMakeFiles/CH32-rev17.3.elf.dir/mcu/CH32V203
-
-build CMakeFiles/CH32-rev17.3.elf.dir/mcu/CH32V203/preset.c.obj: C_COMPILER__CH32-rev17.2e3.2eelf_unscanned_ /home/hamim/work/ESCape32/mcu/CH32V203/preset.c || cmake_object_order_depends_target_CH32-rev17.3.elf
-  DEFINES = -DCH32 -DCH32V203 -DCOMP_MAP=123 -DDEAD_TIME=35 -DSENS_MAP=0xA6 -DTARGET_NAME=\"CH32\" -DVOLT_MUL=110
-  DEP_FILE = CMakeFiles/CH32-rev17.3.elf.dir/mcu/CH32V203/preset.c.obj.d
-  FLAGS = -Os -g -ffreestanding -ffunction-sections -fdata-sections -fsingle-precision-constant -Wall -Wextra -Wpedantic -Wundef -Wshadow -Wredundant-decls -Wstrict-prototypes -Wmissing-prototypes -Wno-variadic-macros -Wno-unused-result -Wno-unused-parameter -march=rv32imac_zicsr -mabi=ilp32
-  INCLUDES = -I/home/hamim/work/libopencm3/include -I/home/hamim/work/ESCape32/src -I/home/hamim/work/ESCape32/mcu/CH32V203 -I/home/hamim/work/ESCape32/mcu/CH32V203/WCH/Core -I/home/hamim/work/ESCape32/mcu/CH32V203/WCH/Peripheral/inc -I/home/hamim/work/ESCape32/mcu/CH32V203/WCH/User
-  OBJECT_DIR = CMakeFiles/CH32-rev17.3.elf.dir
-  OBJECT_FILE_DIR = CMakeFiles/CH32-rev17.3.elf.dir/mcu/CH32V203
-
-build CMakeFiles/CH32-rev17.3.elf.dir/src/io.c.obj: C_COMPILER__CH32-rev17.2e3.2eelf_unscanned_ /home/hamim/work/ESCape32/src/io.c || cmake_object_order_depends_target_CH32-rev17.3.elf
-  DEFINES = -DCH32 -DCH32V203 -DCOMP_MAP=123 -DDEAD_TIME=35 -DSENS_MAP=0xA6 -DTARGET_NAME=\"CH32\" -DVOLT_MUL=110
-  DEP_FILE = CMakeFiles/CH32-rev17.3.elf.dir/src/io.c.obj.d
-  FLAGS = -Os -g -ffreestanding -ffunction-sections -fdata-sections -fsingle-precision-constant -Wall -Wextra -Wpedantic -Wundef -Wshadow -Wredundant-decls -Wstrict-prototypes -Wmissing-prototypes -Wno-variadic-macros -Wno-unused-result -Wno-unused-parameter -march=rv32imac_zicsr -mabi=ilp32
-  INCLUDES = -I/home/hamim/work/libopencm3/include -I/home/hamim/work/ESCape32/src -I/home/hamim/work/ESCape32/mcu/CH32V203 -I/home/hamim/work/ESCape32/mcu/CH32V203/WCH/Core -I/home/hamim/work/ESCape32/mcu/CH32V203/WCH/Peripheral/inc -I/home/hamim/work/ESCape32/mcu/CH32V203/WCH/User
-  OBJECT_DIR = CMakeFiles/CH32-rev17.3.elf.dir
-  OBJECT_FILE_DIR = CMakeFiles/CH32-rev17.3.elf.dir/src
-
-build CMakeFiles/CH32-rev17.3.elf.dir/src/main.c.obj: C_COMPILER__CH32-rev17.2e3.2eelf_unscanned_ /home/hamim/work/ESCape32/src/main.c || cmake_object_order_depends_target_CH32-rev17.3.elf
-  DEFINES = -DCH32 -DCH32V203 -DCOMP_MAP=123 -DDEAD_TIME=35 -DSENS_MAP=0xA6 -DTARGET_NAME=\"CH32\" -DVOLT_MUL=110
-  DEP_FILE = CMakeFiles/CH32-rev17.3.elf.dir/src/main.c.obj.d
-  FLAGS = -Os -g -ffreestanding -ffunction-sections -fdata-sections -fsingle-precision-constant -Wall -Wextra -Wpedantic -Wundef -Wshadow -Wredundant-decls -Wstrict-prototypes -Wmissing-prototypes -Wno-variadic-macros -Wno-unused-result -Wno-unused-parameter -march=rv32imac_zicsr -mabi=ilp32
-  INCLUDES = -I/home/hamim/work/libopencm3/include -I/home/hamim/work/ESCape32/src -I/home/hamim/work/ESCape32/mcu/CH32V203 -I/home/hamim/work/ESCape32/mcu/CH32V203/WCH/Core -I/home/hamim/work/ESCape32/mcu/CH32V203/WCH/Peripheral/inc -I/home/hamim/work/ESCape32/mcu/CH32V203/WCH/User
-  OBJECT_DIR = CMakeFiles/CH32-rev17.3.elf.dir
-  OBJECT_FILE_DIR = CMakeFiles/CH32-rev17.3.elf.dir/src
-
-build CMakeFiles/CH32-rev17.3.elf.dir/src/prog.c.obj: C_COMPILER__CH32-rev17.2e3.2eelf_unscanned_ /home/hamim/work/ESCape32/src/prog.c || cmake_object_order_depends_target_CH32-rev17.3.elf
-  DEFINES = -DCH32 -DCH32V203 -DCOMP_MAP=123 -DDEAD_TIME=35 -DSENS_MAP=0xA6 -DTARGET_NAME=\"CH32\" -DVOLT_MUL=110
-  DEP_FILE = CMakeFiles/CH32-rev17.3.elf.dir/src/prog.c.obj.d
-  FLAGS = -Os -g -ffreestanding -ffunction-sections -fdata-sections -fsingle-precision-constant -Wall -Wextra -Wpedantic -Wundef -Wshadow -Wredundant-decls -Wstrict-prototypes -Wmissing-prototypes -Wno-variadic-macros -Wno-unused-result -Wno-unused-parameter -march=rv32imac_zicsr -mabi=ilp32
-  INCLUDES = -I/home/hamim/work/libopencm3/include -I/home/hamim/work/ESCape32/src -I/home/hamim/work/ESCape32/mcu/CH32V203 -I/home/hamim/work/ESCape32/mcu/CH32V203/WCH/Core -I/home/hamim/work/ESCape32/mcu/CH32V203/WCH/Peripheral/inc -I/home/hamim/work/ESCape32/mcu/CH32V203/WCH/User
-  OBJECT_DIR = CMakeFiles/CH32-rev17.3.elf.dir
-  OBJECT_FILE_DIR = CMakeFiles/CH32-rev17.3.elf.dir/src
-
-build CMakeFiles/CH32-rev17.3.elf.dir/src/telem.c.obj: C_COMPILER__CH32-rev17.2e3.2eelf_unscanned_ /home/hamim/work/ESCape32/src/telem.c || cmake_object_order_depends_target_CH32-rev17.3.elf
-  DEFINES = -DCH32 -DCH32V203 -DCOMP_MAP=123 -DDEAD_TIME=35 -DSENS_MAP=0xA6 -DTARGET_NAME=\"CH32\" -DVOLT_MUL=110
-  DEP_FILE = CMakeFiles/CH32-rev17.3.elf.dir/src/telem.c.obj.d
-  FLAGS = -Os -g -ffreestanding -ffunction-sections -fdata-sections -fsingle-precision-constant -Wall -Wextra -Wpedantic -Wundef -Wshadow -Wredundant-decls -Wstrict-prototypes -Wmissing-prototypes -Wno-variadic-macros -Wno-unused-result -Wno-unused-parameter -march=rv32imac_zicsr -mabi=ilp32
-  INCLUDES = -I/home/hamim/work/libopencm3/include -I/home/hamim/work/ESCape32/src -I/home/hamim/work/ESCape32/mcu/CH32V203 -I/home/hamim/work/ESCape32/mcu/CH32V203/WCH/Core -I/home/hamim/work/ESCape32/mcu/CH32V203/WCH/Peripheral/inc -I/home/hamim/work/ESCape32/mcu/CH32V203/WCH/User
-  OBJECT_DIR = CMakeFiles/CH32-rev17.3.elf.dir
-  OBJECT_FILE_DIR = CMakeFiles/CH32-rev17.3.elf.dir/src
-
-build CMakeFiles/CH32-rev17.3.elf.dir/src/util.c.obj: C_COMPILER__CH32-rev17.2e3.2eelf_unscanned_ /home/hamim/work/ESCape32/src/util.c || cmake_object_order_depends_target_CH32-rev17.3.elf
-  DEFINES = -DCH32 -DCH32V203 -DCOMP_MAP=123 -DDEAD_TIME=35 -DSENS_MAP=0xA6 -DTARGET_NAME=\"CH32\" -DVOLT_MUL=110
-  DEP_FILE = CMakeFiles/CH32-rev17.3.elf.dir/src/util.c.obj.d
-  FLAGS = -Os -g -ffreestanding -ffunction-sections -fdata-sections -fsingle-precision-constant -Wall -Wextra -Wpedantic -Wundef -Wshadow -Wredundant-decls -Wstrict-prototypes -Wmissing-prototypes -Wno-variadic-macros -Wno-unused-result -Wno-unused-parameter -march=rv32imac_zicsr -mabi=ilp32
-  INCLUDES = -I/home/hamim/work/libopencm3/include -I/home/hamim/work/ESCape32/src -I/home/hamim/work/ESCape32/mcu/CH32V203 -I/home/hamim/work/ESCape32/mcu/CH32V203/WCH/Core -I/home/hamim/work/ESCape32/mcu/CH32V203/WCH/Peripheral/inc -I/home/hamim/work/ESCape32/mcu/CH32V203/WCH/User
-  OBJECT_DIR = CMakeFiles/CH32-rev17.3.elf.dir
-  OBJECT_FILE_DIR = CMakeFiles/CH32-rev17.3.elf.dir/src
-
-build CMakeFiles/CH32-rev17.3.elf.dir/mcu/CH32V203/WCH/Core/core_riscv.c.obj: C_COMPILER__CH32-rev17.2e3.2eelf_unscanned_ /home/hamim/work/ESCape32/mcu/CH32V203/WCH/Core/core_riscv.c || cmake_object_order_depends_target_CH32-rev17.3.elf
-  DEFINES = -DCH32 -DCH32V203 -DCOMP_MAP=123 -DDEAD_TIME=35 -DSENS_MAP=0xA6 -DTARGET_NAME=\"CH32\" -DVOLT_MUL=110
-  DEP_FILE = CMakeFiles/CH32-rev17.3.elf.dir/mcu/CH32V203/WCH/Core/core_riscv.c.obj.d
-  FLAGS = -Os -g -ffreestanding -ffunction-sections -fdata-sections -fsingle-precision-constant -Wall -Wextra -Wpedantic -Wundef -Wshadow -Wredundant-decls -Wstrict-prototypes -Wmissing-prototypes -Wno-variadic-macros -Wno-unused-result -Wno-unused-parameter -march=rv32imac_zicsr -mabi=ilp32
-  INCLUDES = -I/home/hamim/work/libopencm3/include -I/home/hamim/work/ESCape32/src -I/home/hamim/work/ESCape32/mcu/CH32V203 -I/home/hamim/work/ESCape32/mcu/CH32V203/WCH/Core -I/home/hamim/work/ESCape32/mcu/CH32V203/WCH/Peripheral/inc -I/home/hamim/work/ESCape32/mcu/CH32V203/WCH/User
-  OBJECT_DIR = CMakeFiles/CH32-rev17.3.elf.dir
-  OBJECT_FILE_DIR = CMakeFiles/CH32-rev17.3.elf.dir/mcu/CH32V203/WCH/Core
-
-build CMakeFiles/CH32-rev17.3.elf.dir/mcu/CH32V203/WCH/User/system_ch32v20x.c.obj: C_COMPILER__CH32-rev17.2e3.2eelf_unscanned_ /home/hamim/work/ESCape32/mcu/CH32V203/WCH/User/system_ch32v20x.c || cmake_object_order_depends_target_CH32-rev17.3.elf
-  DEFINES = -DCH32 -DCH32V203 -DCOMP_MAP=123 -DDEAD_TIME=35 -DSENS_MAP=0xA6 -DTARGET_NAME=\"CH32\" -DVOLT_MUL=110
-  DEP_FILE = CMakeFiles/CH32-rev17.3.elf.dir/mcu/CH32V203/WCH/User/system_ch32v20x.c.obj.d
-  FLAGS = -Os -g -ffreestanding -ffunction-sections -fdata-sections -fsingle-precision-constant -Wall -Wextra -Wpedantic -Wundef -Wshadow -Wredundant-decls -Wstrict-prototypes -Wmissing-prototypes -Wno-variadic-macros -Wno-unused-result -Wno-unused-parameter -march=rv32imac_zicsr -mabi=ilp32
-  INCLUDES = -I/home/hamim/work/libopencm3/include -I/home/hamim/work/ESCape32/src -I/home/hamim/work/ESCape32/mcu/CH32V203 -I/home/hamim/work/ESCape32/mcu/CH32V203/WCH/Core -I/home/hamim/work/ESCape32/mcu/CH32V203/WCH/Peripheral/inc -I/home/hamim/work/ESCape32/mcu/CH32V203/WCH/User
-  OBJECT_DIR = CMakeFiles/CH32-rev17.3.elf.dir
-  OBJECT_FILE_DIR = CMakeFiles/CH32-rev17.3.elf.dir/mcu/CH32V203/WCH/User
-
-
-# =============================================================================
-# Link build statements for EXECUTABLE target CH32-rev17.3.elf
-
-
-#############################################
-# Link the executable CH32-rev17.3.elf
-
-build CH32-rev17.3.elf: C_EXECUTABLE_LINKER__CH32-rev17.2e3.2eelf_ CMakeFiles/CH32-rev17.3.elf.dir/mcu/CH32V203/config.c.obj CMakeFiles/CH32-rev17.3.elf.dir/mcu/CH32V203/preset.c.obj CMakeFiles/CH32-rev17.3.elf.dir/src/io.c.obj CMakeFiles/CH32-rev17.3.elf.dir/src/main.c.obj CMakeFiles/CH32-rev17.3.elf.dir/src/prog.c.obj CMakeFiles/CH32-rev17.3.elf.dir/src/telem.c.obj CMakeFiles/CH32-rev17.3.elf.dir/src/util.c.obj CMakeFiles/CH32-rev17.3.elf.dir/mcu/CH32V203/WCH/Core/core_riscv.c.obj CMakeFiles/CH32-rev17.3.elf.dir/mcu/CH32V203/WCH/User/system_ch32v20x.c.obj
-  FLAGS = -Os -g
-  LINK_FLAGS = -nostartfiles -Wl,--gc-sections -Wl,--defsym,FLASH_SIZE=64K -T/home/hamim/work/ESCape32/mcu/CH32V203/config.ld -T/home/hamim/work/ESCape32/mcu/common.ld -march=rv32imac_zicsr -mabi=ilp32
-  LINK_LIBRARIES = -lc_nano  -lgcc  -lnosys
-  LINK_PATH = -L/home/hamim/work/libopencm3/lib
-  OBJECT_DIR = CMakeFiles/CH32-rev17.3.elf.dir
-  POST_BUILD = :
-  PRE_LINK = :
-  TARGET_FILE = CH32-rev17.3.elf
-  TARGET_PDB = CH32-rev17.3.elf.dbg
-
-
-#############################################
-# Utility command for CH32
-
-build CH32: phony CMakeFiles/CH32 CH32-rev17.3.bin CH32-rev17.3.hex CH32-rev17.3.elf
-
-
-#############################################
-# Utility command for flash-CH32
-
-build flash-CH32: phony CMakeFiles/flash-CH32 CH32-rev17.3.bin CH32-rev17.3.hex CH32-rev17.3.elf
-
-# =============================================================================
 # Object build statements for EXECUTABLE target AART1-rev17.3.elf
 
 
@@ -4588,28 +4476,6 @@ build rebuild_cache: phony CMakeFiles/rebuild_cache.util
 
 
 #############################################
-# Phony custom command for CMakeFiles/CH32
-
-build CMakeFiles/CH32 | ${cmake_ninja_workdir}CMakeFiles/CH32: phony CH32-rev17.3.hex || CH32-rev17.3.elf
-
-
-#############################################
-# Custom command for CH32-rev17.3.bin
-
-build CH32-rev17.3.bin CH32-rev17.3.hex | ${cmake_ninja_workdir}CH32-rev17.3.bin ${cmake_ninja_workdir}CH32-rev17.3.hex: CUSTOM_COMMAND CH32-rev17.3.elf || CH32-rev17.3.elf
-  COMMAND = cd /home/hamim/work/ESCape32/build && /usr/bin/arm-none-eabi-objcopy -O binary CH32-rev17.3.elf CH32-rev17.3.bin && /usr/bin/arm-none-eabi-objcopy -O ihex CH32-rev17.3.elf CH32-rev17.3.hex
-  DESC = Generating CH32-rev17.3.bin, CH32-rev17.3.hex
-  restat = 1
-
-
-#############################################
-# Custom command for CMakeFiles/flash-CH32
-
-build CMakeFiles/flash-CH32 | ${cmake_ninja_workdir}CMakeFiles/flash-CH32: CUSTOM_COMMAND CH32-rev17.3.hex || CH32-rev17.3.elf
-  COMMAND = cd /home/hamim/work/ESCape32/build && st-flash --reset --connect-under-reset --format ihex write CH32-rev17.3.hex
-
-
-#############################################
 # Phony custom command for CMakeFiles/AART1
 
 build CMakeFiles/AART1 | ${cmake_ninja_workdir}CMakeFiles/AART1: phony AART1-rev17.3.hex || AART1-rev17.3.elf
@@ -6459,7 +6325,7 @@ build flash-BOOT4_PA2: phony boot/flash-BOOT4_PA2
 #############################################
 # Folder: /home/hamim/work/ESCape32/build
 
-build all: phony CH32-rev17.3.elf CH32 AART1-rev17.3.elf AART1 AIRBOT1-rev17.3.elf AIRBOT1 AIRBOT2-rev17.3.elf AIRBOT2 EMAX1-rev17.3.elf EMAX1 ESCAPE1-rev17.3.elf ESCAPE1 ESCAPE2-rev17.3.elf ESCAPE2 ESCAPE3-rev17.3.elf ESCAPE3 ESCAPE4-rev17.3.elf ESCAPE4 ESCAPE5-rev17.3.elf ESCAPE5 FLYCOLOR1-rev17.3.elf FLYCOLOR1 FLYCOLOR2-rev17.3.elf FLYCOLOR2 FLYCOLOR3-rev17.3.elf FLYCOLOR3 FLYINGRC1-rev17.3.elf FLYINGRC1 FREELYRC1-rev17.3.elf FREELYRC1 GEPRC1-rev17.3.elf GEPRC1 HAKRC1-rev17.3.elf HAKRC1 HAKRC2-rev17.3.elf HAKRC2 HAKRC3-rev17.3.elf HAKRC3 HGLRC1-rev17.3.elf HGLRC1 HHOBBIES1-rev17.3.elf HHOBBIES1 HOBBYWING1-rev17.3.elf HOBBYWING1 HOBBYWING2-rev17.3.elf HOBBYWING2 HOLYBRO1-rev17.3.elf HOLYBRO1 IFLIGHT1-rev17.3.elf IFLIGHT1 IFLIGHT2-rev17.3.elf IFLIGHT2 IFLIGHT3-rev17.3.elf IFLIGHT3 IFLIGHT4-rev17.3.elf IFLIGHT4 LUMENIER1-rev17.3.elf LUMENIER1 LYI1-rev17.3.elf LYI1 NEUTRON1-rev17.3.elf NEUTRON1 NEUTRON2-rev17.3.elf NEUTRON2 NEUTRON3-rev17.3.elf NEUTRON3 ODDITYRC1-rev17.3.elf ODDITYRC1 PHOTONDRIVE1-rev17.3.elf PHOTONDRIVE1 RHINO1-rev17.3.elf RHINO1 SEQURE1-rev17.3.elf SEQURE1 SEQURE2-rev17.3.elf SEQURE2 SEQURE3-rev17.3.elf SEQURE3 SKYSTARS1-rev17.3.elf SKYSTARS1 TMOTOR1-rev17.3.elf TMOTOR1 TMOTOR2-rev17.3.elf TMOTOR2 TMOTOR3-rev17.3.elf TMOTOR3 TMOTOR4-rev17.3.elf TMOTOR4 VWING1-rev17.3.elf VWING1 WBP1-rev17.3.elf WBP1 WBP2-rev17.3.elf WBP2 boot/all
+build all: phony AART1-rev17.3.elf AART1 AIRBOT1-rev17.3.elf AIRBOT1 AIRBOT2-rev17.3.elf AIRBOT2 EMAX1-rev17.3.elf EMAX1 ESCAPE1-rev17.3.elf ESCAPE1 ESCAPE2-rev17.3.elf ESCAPE2 ESCAPE3-rev17.3.elf ESCAPE3 ESCAPE4-rev17.3.elf ESCAPE4 ESCAPE5-rev17.3.elf ESCAPE5 FLYCOLOR1-rev17.3.elf FLYCOLOR1 FLYCOLOR2-rev17.3.elf FLYCOLOR2 FLYCOLOR3-rev17.3.elf FLYCOLOR3 FLYINGRC1-rev17.3.elf FLYINGRC1 FREELYRC1-rev17.3.elf FREELYRC1 GEPRC1-rev17.3.elf GEPRC1 HAKRC1-rev17.3.elf HAKRC1 HAKRC2-rev17.3.elf HAKRC2 HAKRC3-rev17.3.elf HAKRC3 HGLRC1-rev17.3.elf HGLRC1 HHOBBIES1-rev17.3.elf HHOBBIES1 HOBBYWING1-rev17.3.elf HOBBYWING1 HOBBYWING2-rev17.3.elf HOBBYWING2 HOLYBRO1-rev17.3.elf HOLYBRO1 IFLIGHT1-rev17.3.elf IFLIGHT1 IFLIGHT2-rev17.3.elf IFLIGHT2 IFLIGHT3-rev17.3.elf IFLIGHT3 IFLIGHT4-rev17.3.elf IFLIGHT4 LUMENIER1-rev17.3.elf LUMENIER1 LYI1-rev17.3.elf LYI1 NEUTRON1-rev17.3.elf NEUTRON1 NEUTRON2-rev17.3.elf NEUTRON2 NEUTRON3-rev17.3.elf NEUTRON3 ODDITYRC1-rev17.3.elf ODDITYRC1 PHOTONDRIVE1-rev17.3.elf PHOTONDRIVE1 RHINO1-rev17.3.elf RHINO1 SEQURE1-rev17.3.elf SEQURE1 SEQURE2-rev17.3.elf SEQURE2 SEQURE3-rev17.3.elf SEQURE3 SKYSTARS1-rev17.3.elf SKYSTARS1 TMOTOR1-rev17.3.elf TMOTOR1 TMOTOR2-rev17.3.elf TMOTOR2 TMOTOR3-rev17.3.elf TMOTOR3 TMOTOR4-rev17.3.elf TMOTOR4 VWING1-rev17.3.elf VWING1 WBP1-rev17.3.elf WBP1 WBP2-rev17.3.elf WBP2 boot/all
 
 # =============================================================================
 
@@ -6475,14 +6341,14 @@ build boot/all: phony boot/BOOT1_PA2-rev4.elf boot/BOOT1_PA2 boot/BOOT1_PB4-rev4
 #############################################
 # Re-run CMake if any of its inputs changed.
 
-build build.ninja: RERUN_CMAKE | /home/hamim/work/ESCape32/CMakeLists.txt /home/hamim/work/ESCape32/boot/CMakeLists.txt /home/hamim/work/ESCape32/boot/mcu/STM32F0/config.cmake /home/hamim/work/ESCape32/boot/mcu/STM32G0/config.cmake /home/hamim/work/ESCape32/boot/mcu/STM32G4/config.cmake /home/hamim/work/ESCape32/mcu/AT32F421/config.cmake /home/hamim/work/ESCape32/mcu/CH32V203/config.cmake /home/hamim/work/ESCape32/mcu/GD32E230/config.cmake /home/hamim/work/ESCape32/mcu/GD32F350/config.cmake /home/hamim/work/ESCape32/mcu/STM32F051/config.cmake /home/hamim/work/ESCape32/mcu/STM32G071/config.cmake /home/hamim/work/ESCape32/mcu/STM32G431/config.cmake /home/hamim/work/ESCape32/mcu/STM32L431/config.cmake /usr/share/cmake-3.28/Modules/CMakeCInformation.cmake /usr/share/cmake-3.28/Modules/CMakeCommonLanguageInclude.cmake /usr/share/cmake-3.28/Modules/CMakeGenericSystem.cmake /usr/share/cmake-3.28/Modules/CMakeInitializeConfigs.cmake /usr/share/cmake-3.28/Modules/CMakeLanguageInformation.cmake /usr/share/cmake-3.28/Modules/CMakeSystemSpecificInformation.cmake /usr/share/cmake-3.28/Modules/CMakeSystemSpecificInitialize.cmake /usr/share/cmake-3.28/Modules/Compiler/CMakeCommonCompilerMacros.cmake /usr/share/cmake-3.28/Modules/Compiler/GNU-C.cmake /usr/share/cmake-3.28/Modules/Compiler/GNU.cmake /usr/share/cmake-3.28/Modules/Platform/Generic.cmake CMakeCache.txt CMakeFiles/3.28.3/CMakeCCompiler.cmake CMakeFiles/3.28.3/CMakeSystem.cmake
+build build.ninja: RERUN_CMAKE | /home/hamim/work/ESCape32/CMakeLists.txt /home/hamim/work/ESCape32/boot/CMakeLists.txt /home/hamim/work/ESCape32/boot/mcu/STM32F0/config.cmake /home/hamim/work/ESCape32/boot/mcu/STM32G0/config.cmake /home/hamim/work/ESCape32/boot/mcu/STM32G4/config.cmake /home/hamim/work/ESCape32/mcu/AT32F421/config.cmake /home/hamim/work/ESCape32/mcu/GD32E230/config.cmake /home/hamim/work/ESCape32/mcu/GD32F350/config.cmake /home/hamim/work/ESCape32/mcu/STM32F051/config.cmake /home/hamim/work/ESCape32/mcu/STM32G071/config.cmake /home/hamim/work/ESCape32/mcu/STM32G431/config.cmake /home/hamim/work/ESCape32/mcu/STM32L431/config.cmake /usr/share/cmake-3.28/Modules/CMakeCInformation.cmake /usr/share/cmake-3.28/Modules/CMakeCommonLanguageInclude.cmake /usr/share/cmake-3.28/Modules/CMakeGenericSystem.cmake /usr/share/cmake-3.28/Modules/CMakeInitializeConfigs.cmake /usr/share/cmake-3.28/Modules/CMakeLanguageInformation.cmake /usr/share/cmake-3.28/Modules/CMakeSystemSpecificInformation.cmake /usr/share/cmake-3.28/Modules/CMakeSystemSpecificInitialize.cmake /usr/share/cmake-3.28/Modules/Compiler/CMakeCommonCompilerMacros.cmake /usr/share/cmake-3.28/Modules/Compiler/GNU-C.cmake /usr/share/cmake-3.28/Modules/Compiler/GNU.cmake /usr/share/cmake-3.28/Modules/Platform/Generic.cmake CMakeCache.txt CMakeFiles/3.28.3/CMakeCCompiler.cmake CMakeFiles/3.28.3/CMakeSystem.cmake
   pool = console
 
 
 #############################################
 # A missing CMake input file is not an error.
 
-build /home/hamim/work/ESCape32/CMakeLists.txt /home/hamim/work/ESCape32/boot/CMakeLists.txt /home/hamim/work/ESCape32/boot/mcu/STM32F0/config.cmake /home/hamim/work/ESCape32/boot/mcu/STM32G0/config.cmake /home/hamim/work/ESCape32/boot/mcu/STM32G4/config.cmake /home/hamim/work/ESCape32/mcu/AT32F421/config.cmake /home/hamim/work/ESCape32/mcu/CH32V203/config.cmake /home/hamim/work/ESCape32/mcu/GD32E230/config.cmake /home/hamim/work/ESCape32/mcu/GD32F350/config.cmake /home/hamim/work/ESCape32/mcu/STM32F051/config.cmake /home/hamim/work/ESCape32/mcu/STM32G071/config.cmake /home/hamim/work/ESCape32/mcu/STM32G431/config.cmake /home/hamim/work/ESCape32/mcu/STM32L431/config.cmake /usr/share/cmake-3.28/Modules/CMakeCInformation.cmake /usr/share/cmake-3.28/Modules/CMakeCommonLanguageInclude.cmake /usr/share/cmake-3.28/Modules/CMakeGenericSystem.cmake /usr/share/cmake-3.28/Modules/CMakeInitializeConfigs.cmake /usr/share/cmake-3.28/Modules/CMakeLanguageInformation.cmake /usr/share/cmake-3.28/Modules/CMakeSystemSpecificInformation.cmake /usr/share/cmake-3.28/Modules/CMakeSystemSpecificInitialize.cmake /usr/share/cmake-3.28/Modules/Compiler/CMakeCommonCompilerMacros.cmake /usr/share/cmake-3.28/Modules/Compiler/GNU-C.cmake /usr/share/cmake-3.28/Modules/Compiler/GNU.cmake /usr/share/cmake-3.28/Modules/Platform/Generic.cmake CMakeCache.txt CMakeFiles/3.28.3/CMakeCCompiler.cmake CMakeFiles/3.28.3/CMakeSystem.cmake: phony
+build /home/hamim/work/ESCape32/CMakeLists.txt /home/hamim/work/ESCape32/boot/CMakeLists.txt /home/hamim/work/ESCape32/boot/mcu/STM32F0/config.cmake /home/hamim/work/ESCape32/boot/mcu/STM32G0/config.cmake /home/hamim/work/ESCape32/boot/mcu/STM32G4/config.cmake /home/hamim/work/ESCape32/mcu/AT32F421/config.cmake /home/hamim/work/ESCape32/mcu/GD32E230/config.cmake /home/hamim/work/ESCape32/mcu/GD32F350/config.cmake /home/hamim/work/ESCape32/mcu/STM32F051/config.cmake /home/hamim/work/ESCape32/mcu/STM32G071/config.cmake /home/hamim/work/ESCape32/mcu/STM32G431/config.cmake /home/hamim/work/ESCape32/mcu/STM32L431/config.cmake /usr/share/cmake-3.28/Modules/CMakeCInformation.cmake /usr/share/cmake-3.28/Modules/CMakeCommonLanguageInclude.cmake /usr/share/cmake-3.28/Modules/CMakeGenericSystem.cmake /usr/share/cmake-3.28/Modules/CMakeInitializeConfigs.cmake /usr/share/cmake-3.28/Modules/CMakeLanguageInformation.cmake /usr/share/cmake-3.28/Modules/CMakeSystemSpecificInformation.cmake /usr/share/cmake-3.28/Modules/CMakeSystemSpecificInitialize.cmake /usr/share/cmake-3.28/Modules/Compiler/CMakeCommonCompilerMacros.cmake /usr/share/cmake-3.28/Modules/Compiler/GNU-C.cmake /usr/share/cmake-3.28/Modules/Compiler/GNU.cmake /usr/share/cmake-3.28/Modules/Platform/Generic.cmake CMakeCache.txt CMakeFiles/3.28.3/CMakeCCompiler.cmake CMakeFiles/3.28.3/CMakeSystem.cmake: phony
 
 
 #############################################

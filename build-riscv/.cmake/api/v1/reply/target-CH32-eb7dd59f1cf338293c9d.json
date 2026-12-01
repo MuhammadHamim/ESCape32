@@ -19,13 +19,13 @@
 			{
 				"command" : 1,
 				"file" : 0,
-				"line" : 102,
+				"line" : 107,
 				"parent" : 0
 			},
 			{
 				"command" : 0,
 				"file" : 0,
-				"line" : 94,
+				"line" : 98,
 				"parent" : 1
 			}
 		]
@@ -36,8 +36,8 @@
 			"id" : "CH32-rev17.3.elf::@6890427a1f51a3e7e1df"
 		}
 	],
-	"id" : "flash-CH32::@6890427a1f51a3e7e1df",
-	"name" : "flash-CH32",
+	"id" : "CH32::@6890427a1f51a3e7e1df",
+	"name" : "CH32",
 	"paths" : 
 	{
 		"build" : ".",
@@ -66,13 +66,13 @@
 		{
 			"backtrace" : 2,
 			"isGenerated" : true,
-			"path" : "build-riscv/CMakeFiles/flash-CH32",
+			"path" : "build-riscv/CMakeFiles/CH32",
 			"sourceGroupIndex" : 0
 		},
 		{
 			"backtrace" : 0,
 			"isGenerated" : true,
-			"path" : "build-riscv/CMakeFiles/flash-CH32.rule",
+			"path" : "build-riscv/CMakeFiles/CH32.rule",
 			"sourceGroupIndex" : 1
 		},
 		{

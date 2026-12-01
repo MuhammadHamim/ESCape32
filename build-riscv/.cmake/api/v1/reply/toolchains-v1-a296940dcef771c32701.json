@@ -6,6 +6,22 @@
 			"compiler" : 
 			{
 				"id" : "GNU",
+				"implicit" : {},
+				"path" : "/home/hamim/work/ESCape32/tools/riscv-gcc/bin/riscv-wch-elf-gcc",
+				"version" : ""
+			},
+			"language" : "ASM",
+			"sourceFileExtensions" : 
+			[
+				"s",
+				"S",
+				"asm"
+			]
+		},
+		{
+			"compiler" : 
+			{
+				"id" : "GNU",
 				"implicit" : 
 				{
 					"includeDirectories" : 

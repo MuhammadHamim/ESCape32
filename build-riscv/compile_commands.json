@@ -52,5 +52,29 @@
   "command": "/home/hamim/work/ESCape32/tools/riscv-gcc/bin/riscv-wch-elf-gcc -DCH32 -DCH32V203 -DTARGET_NAME=\\\"CH32\\\" -I/home/hamim/work/ESCape32/src -I/home/hamim/work/ESCape32/mcu/CH32V203 -isystem /home/hamim/work/ESCape32/mcu/CH32V203/WCH/Core -isystem /home/hamim/work/ESCape32/mcu/CH32V203/WCH/Peripheral/inc -isystem /home/hamim/work/ESCape32/mcu/CH32V203/WCH/User -Os -g -ffreestanding -ffunction-sections -fdata-sections -fsingle-precision-constant -Wall -Wextra -Wpedantic -Wundef -Wshadow -Wredundant-decls -Wstrict-prototypes -Wmissing-prototypes -Wno-variadic-macros -Wno-unused-result -Wno-unused-parameter -march=rv32imac_zicsr_zifencei -mabi=ilp32 -w -o CMakeFiles/CH32-rev17.3.elf.dir/mcu/CH32V203/WCH/User/system_ch32v20x.c.obj -c /home/hamim/work/ESCape32/mcu/CH32V203/WCH/User/system_ch32v20x.c",
   "file": "/home/hamim/work/ESCape32/mcu/CH32V203/WCH/User/system_ch32v20x.c",
   "output": "CMakeFiles/CH32-rev17.3.elf.dir/mcu/CH32V203/WCH/User/system_ch32v20x.c.obj"
+},
+{
+  "directory": "/home/hamim/work/ESCape32/build-riscv",
+  "command": "/home/hamim/work/ESCape32/tools/riscv-gcc/bin/riscv-wch-elf-gcc -DCH32 -DCH32V203 -DTARGET_NAME=\\\"CH32\\\" -I/home/hamim/work/ESCape32/src -I/home/hamim/work/ESCape32/mcu/CH32V203 -isystem /home/hamim/work/ESCape32/mcu/CH32V203/WCH/Core -isystem /home/hamim/work/ESCape32/mcu/CH32V203/WCH/Peripheral/inc -isystem /home/hamim/work/ESCape32/mcu/CH32V203/WCH/User -march=rv32imac_zicsr_zifencei -mabi=ilp32 -ffreestanding -ffunction-sections -fdata-sections -fsingle-precision-constant -Wall -Wextra -Wpedantic -Wundef -Wshadow -Wredundant-decls -Wstrict-prototypes -Wmissing-prototypes -Wno-variadic-macros -Wno-unused-result -Wno-unused-parameter -march=rv32imac_zicsr_zifencei -mabi=ilp32 -o CMakeFiles/CH32-rev17.3.elf.dir/mcu/CH32V203/WCH/Startup/startup_ch32v20x_D6.S.obj -c /home/hamim/work/ESCape32/mcu/CH32V203/WCH/Startup/startup_ch32v20x_D6.S",
+  "file": "/home/hamim/work/ESCape32/mcu/CH32V203/WCH/Startup/startup_ch32v20x_D6.S",
+  "output": "CMakeFiles/CH32-rev17.3.elf.dir/mcu/CH32V203/WCH/Startup/startup_ch32v20x_D6.S.obj"
+},
+{
+  "directory": "/home/hamim/work/ESCape32/build-riscv",
+  "command": "/home/hamim/work/ESCape32/tools/riscv-gcc/bin/riscv-wch-elf-gcc -DCH32 -DCH32V203 -DTARGET_NAME=\\\"CH32\\\" -I/home/hamim/work/ESCape32/src -I/home/hamim/work/ESCape32/mcu/CH32V203 -isystem /home/hamim/work/ESCape32/mcu/CH32V203/WCH/Core -isystem /home/hamim/work/ESCape32/mcu/CH32V203/WCH/Peripheral/inc -isystem /home/hamim/work/ESCape32/mcu/CH32V203/WCH/User -Os -g -ffreestanding -ffunction-sections -fdata-sections -fsingle-precision-constant -Wall -Wextra -Wpedantic -Wundef -Wshadow -Wredundant-decls -Wstrict-prototypes -Wmissing-prototypes -Wno-variadic-macros -Wno-unused-result -Wno-unused-parameter -march=rv32imac_zicsr_zifencei -mabi=ilp32 -o CMakeFiles/CH32-rev17.3.elf.dir/mcu/CH32V203/WCH/Peripheral/src/ch32v20x_adc.c.obj -c /home/hamim/work/ESCape32/mcu/CH32V203/WCH/Peripheral/src/ch32v20x_adc.c",
+  "file": "/home/hamim/work/ESCape32/mcu/CH32V203/WCH/Peripheral/src/ch32v20x_adc.c",
+  "output": "CMakeFiles/CH32-rev17.3.elf.dir/mcu/CH32V203/WCH/Peripheral/src/ch32v20x_adc.c.obj"
+},
+{
+  "directory": "/home/hamim/work/ESCape32/build-riscv",
+  "command": "/home/hamim/work/ESCape32/tools/riscv-gcc/bin/riscv-wch-elf-gcc -DCH32 -DCH32V203 -DTARGET_NAME=\\\"CH32\\\" -I/home/hamim/work/ESCape32/src -I/home/hamim/work/ESCape32/mcu/CH32V203 -isystem /home/hamim/work/ESCape32/mcu/CH32V203/WCH/Core -isystem /home/hamim/work/ESCape32/mcu/CH32V203/WCH/Peripheral/inc -isystem /home/hamim/work/ESCape32/mcu/CH32V203/WCH/User -Os -g -ffreestanding -ffunction-sections -fdata-sections -fsingle-precision-constant -Wall -Wextra -Wpedantic -Wundef -Wshadow -Wredundant-decls -Wstrict-prototypes -Wmissing-prototypes -Wno-variadic-macros -Wno-unused-result -Wno-unused-parameter -march=rv32imac_zicsr_zifencei -mabi=ilp32 -o CMakeFiles/CH32-rev17.3.elf.dir/mcu/CH32V203/WCH/Peripheral/src/ch32v20x_opa.c.obj -c /home/hamim/work/ESCape32/mcu/CH32V203/WCH/Peripheral/src/ch32v20x_opa.c",
+  "file": "/home/hamim/work/ESCape32/mcu/CH32V203/WCH/Peripheral/src/ch32v20x_opa.c",
+  "output": "CMakeFiles/CH32-rev17.3.elf.dir/mcu/CH32V203/WCH/Peripheral/src/ch32v20x_opa.c.obj"
+},
+{
+  "directory": "/home/hamim/work/ESCape32/build-riscv",
+  "command": "/home/hamim/work/ESCape32/tools/riscv-gcc/bin/riscv-wch-elf-gcc -DCH32 -DCH32V203 -DTARGET_NAME=\\\"CH32\\\" -I/home/hamim/work/ESCape32/src -I/home/hamim/work/ESCape32/mcu/CH32V203 -isystem /home/hamim/work/ESCape32/mcu/CH32V203/WCH/Core -isystem /home/hamim/work/ESCape32/mcu/CH32V203/WCH/Peripheral/inc -isystem /home/hamim/work/ESCape32/mcu/CH32V203/WCH/User -Os -g -ffreestanding -ffunction-sections -fdata-sections -fsingle-precision-constant -Wall -Wextra -Wpedantic -Wundef -Wshadow -Wredundant-decls -Wstrict-prototypes -Wmissing-prototypes -Wno-variadic-macros -Wno-unused-result -Wno-unused-parameter -march=rv32imac_zicsr_zifencei -mabi=ilp32 -o CMakeFiles/CH32-rev17.3.elf.dir/mcu/CH32V203/WCH/Peripheral/src/ch32v20x_flash.c.obj -c /home/hamim/work/ESCape32/mcu/CH32V203/WCH/Peripheral/src/ch32v20x_flash.c",
+  "file": "/home/hamim/work/ESCape32/mcu/CH32V203/WCH/Peripheral/src/ch32v20x_flash.c",
+  "output": "CMakeFiles/CH32-rev17.3.elf.dir/mcu/CH32V203/WCH/Peripheral/src/ch32v20x_flash.c.obj"
 }
 ]
