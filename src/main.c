@@ -719,10 +719,14 @@ void main(void)
 		hall = 0x10000;
 	}
 #endif
+#ifdef CH32V203
+	starttick();
+#else
 	nvic_set_priority(NVIC_PENDSV_IRQ, 0x80);
 	STK_RVR = CLK_KHZ / 16 - 1; // 16kHz
 	STK_CVR = 0;
 	STK_CSR = STK_CSR_ENABLE | STK_CSR_TICKINT | STK_CSR_CLKSOURCE_AHB;
+#endif
 #ifndef ANALOG
 #if SENS_CNT >= 1
 	int cells = cfg.prot_cells;
@@ -732,7 +736,11 @@ void main(void)
 		cells = (volt + 439) / 440; // Assume maximum 4.4V per battery cell
 #endif
 	int csr = RCC_CSR;
+#ifdef CH32V203
+	RCC_CSR |= RCC_CSR_RMVF; // Clear reset flags(keep the other bits)
+#else
 	RCC_CSR = RCC_CSR_RMVF; // Clear reset flags
+#endif
 	if (!(csr & (RCC_CSR_IWDGRSTF | RCC_CSR_WWDGRSTF)))
 	{ // Power-on
 		const char *str = cfg.music;

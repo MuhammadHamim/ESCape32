@@ -212,4 +212,16 @@
 #define TIM_CR2_CCUS 0x0004              // COM event may also be caused by a trigger from another timer
 #define TIM_CR2_MMS_COMPARE_PULSE 0x0030 // TRGO = OC1 pulse
 
+// ---- core: sleep and software interrupt (replaces the ARM SCB registers) ----
+#define SCB_SCR (NVIC->SCTLR)
+#define SCB_SCR_SLEEPONEXIT 0x00000002
+#define SCB_ICSR (NVIC->IPSR[(uint32_t)Software_IRQn >> 5])
+#define SCB_ICSR_PENDSVSET (1u << ((uint32_t)Software_IRQn & 0x1f))
+
+// ---- reset flags ("why did the chip restart?") ----
+#define RCC_CSR (RCC->RSTSCKR)
+#define RCC_CSR_RMVF 0x01000000
+#define RCC_CSR_IWDGRSTF 0x20000000
+#define RCC_CSR_WWDGRSTF 0x40000000
+
 #endif // CH32V203

@@ -1,15 +1,13 @@
 # ninja log v5
-10	47	1795762990059715272	build.ninja	8c808a5d33fb6ea3
-4	78	1795762637983296162	CMakeFiles/CH32-rev17.3.elf.dir/mcu/CH32V203/preset.c.obj	dbf46dde64201a7d
-4	249	1795762638152422173	CMakeFiles/CH32-rev17.3.elf.dir/src/io.c.obj	315f1d32d9bdc230
-5	100	1795762638005729896	CMakeFiles/CH32-rev17.3.elf.dir/mcu/CH32V203/WCH/Core/core_riscv.c.obj	52568c527d2f89cc
-6	125	1795762638028155602	CMakeFiles/CH32-rev17.3.elf.dir/mcu/CH32V203/WCH/User/system_ch32v20x.c.obj	d8e9b0e868e1cea8
-3	192	1795762638092293187	CMakeFiles/CH32-rev17.3.elf.dir/mcu/CH32V203/config.c.obj	9f0263e79345e057
-4	570	1795762638472720211	CMakeFiles/CH32-rev17.3.elf.dir/src/prog.c.obj	9f4858efcfc966d2
+10	47	1796087226955867221	build.ninja	8c808a5d33fb6ea3
 17	102	1795769151153050814	CMakeFiles/CH32-rev17.3.elf.dir/mcu/CH32V203/preset.c.obj	dbf46dde64201a7d
+18	471	1795769151521619037	CMakeFiles/CH32-rev17.3.elf.dir/src/io.c.obj	315f1d32d9bdc230
+14	453	1795771548129345079	CMakeFiles/CH32-rev17.3.elf.dir/src/util.c.obj	abfed62b9c75dc9f
 20	146	1795769151193703027	CMakeFiles/CH32-rev17.3.elf.dir/mcu/CH32V203/WCH/Core/core_riscv.c.obj	52568c527d2f89cc
 21	190	1795769151237703149	CMakeFiles/CH32-rev17.3.elf.dir/mcu/CH32V203/WCH/User/system_ch32v20x.c.obj	d8e9b0e868e1cea8
 16	347	1795769151397414192	CMakeFiles/CH32-rev17.3.elf.dir/mcu/CH32V203/config.c.obj	9f0263e79345e057
-18	471	1795769151521619037	CMakeFiles/CH32-rev17.3.elf.dir/src/io.c.obj	315f1d32d9bdc230
 19	1178	1795769152228587005	CMakeFiles/CH32-rev17.3.elf.dir/src/prog.c.obj	9f4858efcfc966d2
-14	453	1795771548129345079	CMakeFiles/CH32-rev17.3.elf.dir/src/util.c.obj	abfed62b9c75dc9f
+9	165	1796089187572222133	CMakeFiles/CH32-rev17.3.elf.dir/mcu/CH32V203/config.c.obj	9f0263e79345e057
+11	234	1796089187641248039	CMakeFiles/CH32-rev17.3.elf.dir/src/util.c.obj	abfed62b9c75dc9f
+9	238	1796089187644865029	CMakeFiles/CH32-rev17.3.elf.dir/src/io.c.obj	315f1d32d9bdc230
+10	517	1796089187924438143	CMakeFiles/CH32-rev17.3.elf.dir/src/prog.c.obj	9f4858efcfc966d2
