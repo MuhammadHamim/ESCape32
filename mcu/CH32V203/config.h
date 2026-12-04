@@ -80,12 +80,14 @@
  *   - CH3   - PA10 (Pin 31) - Phase C High
  *   - CH3N  - PB15 (Pin 28) - Phase C Low (default, no remap needed)
  *
- * - Internal OPAs (BEMF Comparators, enabled because PB13..PB15 handle TIM1_CHxN):
- *   - OPA1_CH1P - PB0  (Pin 18) - Phase A BEMF input
- *   - OPA2_CH1P - PA7  (Pin 17) - Phase B BEMF input
- *   - OPA1_CH1N - PA6  (Pin 16) - Phase C BEMF input (or shared/muxed via OPA_CTLR)
- *   - OPA1_CH0N - PB11 (Pin 22) - Virtual Neutral / Star Point for OPA1
- *   - OPA2_CH0N - PB10 (Pin 21) - Virtual Neutral / Star Point for OPA2
+ * - Internal OPAs (BEMF comparators). Phases on the N inputs, virtual neutral on the P inputs,
+ *   so every row of cmpmap[] in config.c has inv = 1:
+ *   - OPA1_CH0N - PB11 (Pin 22) - Phase A BEMF input
+ *   - OPA2_CH0N - PB10 (Pin 21) - Phase B BEMF input
+ *   - OPA1_CH1N - PA6  (Pin 16) - Phase C BEMF input
+ *   - OPA1_CH1P - PB0  (Pin 18) - Virtual Neutral for OPA1 (phase A and phase C)
+ *   - OPA2_CH1P - PA7  (Pin 17) - Virtual Neutral for OPA2 (phase B)
+ *   - OPA1_CH0P / OPA2_CH0P = PB15 / PB14 = TIM1_CH3N / CH2N: NEVER select CHP0.
  *   - OPA1_OUT1 - PB1  (Pin 19) - OPA1 Comparator Out -> PCB trace to PA0 (TIM2_CH1)
  *   - OPA2_OUT1 - PA4  (Pin 14) - OPA2 Comparator Out -> PCB trace to PA1 (TIM2_CH2)
  *   (Note: PA2/OPA2_OUT0 and PA3/OPA1_OUT0 are left unused so PA2/PA3 stay free for USART2.)
@@ -93,7 +95,7 @@
  * - TIM2 (Interface Timer: Zero-cross capture on CC1+CC2, internal OC/TRGO on CC3, Remap TIM2_RM = 10b):
  *   - CH1   - PA0  (Pin 10) - Input Capture 1 (wired on PCB from PB1 / OPA1_OUT1)
  *   - CH2   - PA1  (Pin 11) - Input Capture 2 (wired on PCB from PA4 / OPA2_OUT1)
- *   - CH3_2 - PB10 (Pin 21) - Internal Output Compare only (do NOT enable AF output on PB10)
+ *   - CH3_2 - PB10 (Pin 21) - Internal Output Compare only (do NOT enable AF output on PB10; the pin carries phase B, analog)
  *
  * - TIM3 (Throttle / DShot Input-Output Timer, Partial Remap TIM3_RM = 10b):
  *   - CH1_2 - PB4  (Pin 40) - IOTIM Signal -> DMA1 CH6
@@ -114,7 +116,7 @@
  *   - RX    - PA3  (Pin 13) - Default RX -> IRQ-driven (DMA1 CH6 reserved for TIM3_CH1)
  *
  * - ADC1 (Analog Sensing, DMA1 CH1):
- *   - ADC_IN5 - PA5 (Pin 15) - VBUS / Current Sense (additional ADC channels available on unused PA/PB pins)
+ *   - ADC_IN5 - PA5 (Pin 15) - VBUS sense (also OPA2_CH1N: never select NSEL = CHN1 on OPA2) (additional ADC channels on unused PA/PB pins)
  *
  * - Debug / Flashing (2-Wire SDI):
  *   - SWDIO - PA13 (Pin 34)

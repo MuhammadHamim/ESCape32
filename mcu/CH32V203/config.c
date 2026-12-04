@@ -22,7 +22,9 @@
 //   USART1 telemetry on PB6 (remap), DMA1 ch4 TX / ch5 RX
 //   USART2 optional serial throttle on PA2, DMA1 ch7 TX
 //   ADC1  voltage on IN5 (PA5) + internal temperature + internal Vref, DMA1 ch1
-//   OPA1/OPA2 used as open-loop comparators for BEMF
+//   OPA1/OPA2 used as open-loop comparators for BEMF:
+//    phases on the N inputs (A=PB11, B=PB10, C=PA6), virtual neutral on the P inputs (PB0, PA7).
+//     CHP0 (PB15/PB14) is NEVER used: those pins are the TIM1 low-side gates.
 // =============================================================================
 
 #include "ch32v20x.h"
@@ -157,19 +159,22 @@ static int adccorr(int raw)
 typedef struct
 {
 	uint8_t opa;  // OPA1 / OPA2
-	uint8_t psel; // positive input select (CHP0 / CHP1)
+	uint8_t psel; // positive input select (CHP1 only; CHP0 = PB15/PB14 = TIM1 low-side gates)
 	uint8_t nsel; // negative input select (CHN0 / CHN1)
 	uint8_t ch;	  // TIM2 capture channel fed by this op-amp (1 or 2)
+	uint8_t inv;  // 1 = phase is on the N input (op-amp output is inverted), 0 = phase on the P input
 } Cmp;
 
 static const Cmp cmpmap[3] = {
-	{OPA1, CHP1, CHN0, 1}, // board input 1 = phase A: PB0 (OPA1_CH1P) vs virtual neutral PB11 (OPA1_CH0N)
-	{OPA2, CHP1, CHN0, 2}, // board input 2 = phase B: PA7 (OPA2_CH1P) vs virtual neutral PB10 (OPA2_CH0N)
-	{OPA1, CHP0, CHN1, 1}, // board input 3 = phase C: PA6 (OPA1_CH1N) vs ??? on CHP0  -- UNRESOLVED, see notes
+	//  opa   psel   nsel   ch  inv
+	{OPA1, CHP1, CHN0, 1, 1}, // input 1 = phase A on PB11 (N), neutral on PB0 (P)
+	{OPA2, CHP1, CHN0, 2, 1}, // input 2 = phase B on PB10 (N), neutral on PA7 (P)
+	{OPA1, CHP1, CHN1, 1, 1}, // input 3 = phase C on PA6  (N), neutral on PB0 (P)
 };
 
-// 0 = op-amp output is HIGH when phase > neutral (phase on P, neutral on N).
-// Set -DCMP_OUT_INV if a row of cmpmap has the phase on the N side.
+// Op-amp output is HIGH when P > N. The per-row field Cmp.inv says whether the phase is on the
+// N side (inv = 1: output HIGH when phase < neutral). CMP_OUT_INV is an extra global flip on top of
+// that, normally 0. Effective inversion = CMP_OUT_INV ^ inv. Do NOT also set it for this board.
 #ifndef CMP_OUT_INV
 #define CMP_OUT_INV 0
 #endif
@@ -205,11 +210,12 @@ void init(void)
 	pin(GPIOB, 15, PIN_AF_PP); // TIM1_CH3N
 
 	// Op-amp pins: analog mode (inputs and outputs)
-	pin(GPIOB, 0, PIN_ANALOG);	// OPA1_CH1P  phase A
-	pin(GPIOA, 7, PIN_ANALOG);	// OPA2_CH1P  phase B
+	pin(GPIOB, 11, PIN_ANALOG); // OPA1_CH0N  phase A
+	pin(GPIOB, 10, PIN_ANALOG); // OPA2_CH0N  phase B (also TIM2_CH3 remap target: never enable CC3E!)
 	pin(GPIOA, 6, PIN_ANALOG);	// OPA1_CH1N  phase C
-	pin(GPIOB, 11, PIN_ANALOG); // OPA1_CH0N  neutral
-	pin(GPIOB, 10, PIN_ANALOG); // OPA2_CH0N  neutral (also TIM2_CH3 remap target: never enable CC3E!)
+	pin(GPIOB, 0, PIN_ANALOG);	// OPA1_CH1P  virtual neutral
+	pin(GPIOA, 7, PIN_ANALOG);	// OPA2_CH1P  virtual neutral
+
 	pin(GPIOB, 1, PIN_ANALOG);	// OPA1_OUT1
 	pin(GPIOA, 4, PIN_ANALOG);	// OPA2_OUT1
 	// Capture inputs, wired on the PCB to the two op-amp outputs
@@ -323,22 +329,25 @@ void hsictl(int x)
 }
 
 // -----------------------------------------------------------------------------
-// compctl(x): x & 3 = phase code (0 = none), x & 4 = rising BEMF (see main.c table).
-// Called from the COM interrupt right after each commutation.
+// Phase is on the N input: the op-amp output FALLS when the BEMF rises. inv = 1 flips the requested
+// edge to match. CCxP = 0 -> capture rising edge, CCxP = 1 -> capture falling edge.
 // -----------------------------------------------------------------------------
 void compctl(int x)
 {
 	int ph = x & 3;
 	TIM2->CCER &= ~(TIM_CC1E | TIM_CC2E); // no captures while the op-amp input switches
+	// If no phase needs monitoring, disable both operational amplifiers.
 	if (!ph)
 	{
 		OPA_Cmd(OPA1, DISABLE);
 		OPA_Cmd(OPA2, DISABLE);
 		return;
 	}
+	// Select the correct OPA configuration
 	const Cmp *c = &cmpmap[(ph == 1 ? COMP_IN1 : ph == 2 ? COMP_IN2
 														 : COMP_IN3) -
 						   1];
+	// Prepare the OPA configuration
 	OPA_InitTypeDef o;
 	o.OPA_NUM = c->opa;
 	o.Mode = OUT_IO_OUT1; // both op-amps drive their OUT1 pin (PB1 / PA4)
@@ -347,9 +356,11 @@ void compctl(int x)
 	OPA_Init(&o);			 // note: leaves the op-amp disabled ...
 	OPA_Cmd(c->opa, ENABLE); // ... so enable it again
 	int rising = (x & 4) != 0;
-	if (CMP_OUT_INV)
+	if (CMP_OUT_INV ^ c->inv)
 		rising = !rising;
-	// op-amp out rises when BEMF rises -> capture the matching edge (CCxP = 1 means falling edge)
+	// Phase is connected to the negative input.
+	// When phase BEMF rises above virtual neutral, OPA output falls.
+	// Select the corresponding capture edge using the inversion setting.
 	if (c->ch == 1)
 		TIM2->CCER = TIM_CC1E | (rising ? 0 : TIM_CC1P);
 	else
